@@ -1547,3 +1547,26 @@ html[data-mode="night"] .sl-fig .when-day{display:none}html[data-mode="night"] .
 /* relative humidity on the day cards; on narrow screens it is in the chart and table instead */
 .fc-days .rh{color:var(--ink-3)}
 @media (max-width:980px){.fc-days .rh{display:none}}
+
+/* ---------- running news strip under the home hero ---------- */
+.news{border-top:1px solid var(--rule);border-bottom:1px solid var(--rule);background:var(--surface)}
+.news-in{display:flex;align-items:center;gap:clamp(10px,2vw,22px);padding:0 max(var(--gut),calc((100% - var(--wrap))/2 + var(--gut)))}
+.news-label{flex:none;margin:0;display:flex;align-items:center;gap:9px;font-family:var(--serif);font-size:1.15rem;color:var(--pine)}
+.news-dot{width:8px;height:8px;border-radius:50%;background:var(--rose);box-shadow:0 0 0 0 var(--rose-soft);animation:newsPing 2.4s var(--ease) infinite}
+@keyframes newsPing{0%{box-shadow:0 0 0 0 rgba(190,47,76,.45)}70%{box-shadow:0 0 0 9px rgba(190,47,76,0)}100%{box-shadow:0 0 0 0 rgba(190,47,76,0)}}
+.news-view{flex:1;min-width:0;overflow:hidden;-webkit-mask-image:linear-gradient(90deg,transparent,#000 4%,#000 96%,transparent);mask-image:linear-gradient(90deg,transparent,#000 4%,#000 96%,transparent)}
+.news-track{list-style:none;margin:0;padding:0;display:flex;width:max-content;animation:newsRun var(--news-dur,120s) linear infinite}
+.news-track li{flex:none}
+.news-track a{display:flex;align-items:baseline;gap:8px;padding:15px 30px 15px 0;margin-right:30px;border-right:1px solid var(--rule);color:var(--ink-2);text-decoration:none;font-size:.93rem;white-space:nowrap;transition:color .25s}
+.news-track a:hover,.news-track a:focus-visible{color:var(--ink)}
+.news-track a:hover b{color:var(--rose)}
+.news-track time{font-size:.8rem;color:var(--ink-3);font-variant-numeric:tabular-nums}
+.news-track b{font-weight:600;color:var(--pine);transition:color .25s}
+.news:hover .news-track,.news:focus-within .news-track,.news.paused .news-track{animation-play-state:paused}
+@keyframes newsRun{to{transform:translateX(-50%)}}
+.news-pause{flex:none;font:inherit;font-size:.8rem;color:var(--ink-3);background:none;border:1px solid var(--rule-2);border-radius:999px;padding:5px 12px;cursor:pointer}
+.news-pause:hover{color:var(--ink);border-color:var(--ink-3)}
+@media (max-width:640px){.news-label{font-size:1rem}.news-pause{display:none}.news-track a{font-size:.88rem;padding:13px 22px 13px 0;margin-right:22px}}
+@media (prefers-reduced-motion:reduce){
+  .news-track{animation:none}.news-view{overflow-x:auto;-webkit-mask-image:none;mask-image:none}.news-pause,.news-track [aria-hidden="true"]{display:none}.news-dot{animation:none}
+}

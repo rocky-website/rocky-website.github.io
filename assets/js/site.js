@@ -696,3 +696,26 @@
     });
   }
 })();
+
+/* Running news strip on the home page: repeat the list once so the loop is seamless, and pace it by length. */
+(function () {
+  var strip = document.querySelector('.news');
+  if (!strip) return;
+  var track = strip.querySelector('.news-track');
+  var items = Array.prototype.slice.call(track.children);
+  items.forEach(function (li) {
+    var c = li.cloneNode(true);
+    c.setAttribute('aria-hidden', 'true');
+    c.querySelectorAll('a').forEach(function (a) { a.tabIndex = -1; });
+    track.appendChild(c);
+  });
+  function pace() { track.style.setProperty('--news-dur', Math.max(40, track.scrollWidth / 2 / 55) + 's'); }
+  pace();
+  if (document.fonts && document.fonts.ready) document.fonts.ready.then(pace);
+  var btn = strip.querySelector('.news-pause');
+  btn.addEventListener('click', function () {
+    var on = strip.classList.toggle('paused');
+    btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+    btn.textContent = on ? 'Play' : 'Pause';
+  });
+})();

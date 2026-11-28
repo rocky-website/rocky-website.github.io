@@ -33,7 +33,7 @@ if(m!=='day'&&m!=='night')m=clockMode();r.setAttribute('data-mode',m)})();
 </script>
 <link rel="preload" href="assets/fonts/newsreader-latin-opsz-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="assets/fonts/instrument-sans-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="assets/css/site.css?v=46d62c3c">
+<link rel="stylesheet" href="assets/css/site.css?v=c35c15a4">
 
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"Person","name":"Shiwam Singh","jobTitle":"PhD researcher, atmospheric science","affiliation":{"@type":"Organization","name":"Indian Institute of Technology Roorkee","department":"Centre of Excellence in Disaster Mitigation and Management"},"alumniOf":[{"@type":"CollegeOrUniversity","name":"Indian Institute of Technology Hyderabad"}],"knowsAbout":["Boundary layer meteorology","Surface layer parameterization","Monin-Obukhov similarity theory","Eddy covariance","WRF model","Numerical weather prediction","Mountain meteorology"],"url":"https://rocky-website.github.io/","image":"https://rocky-website.github.io/assets/img/home-portrait.jpg","sameAs":["https://scholar.google.co.in/citations?user=D6hiOkkAAAAJ&hl=en","https://www.researchgate.net/profile/Shiwam-Singh-2","https://www.linkedin.com/in/shiwam-singh-ab1392219"]}
@@ -122,6 +122,38 @@ if(m!=='day'&&m!=='night')m=clockMode();r.setAttribute('data-mode',m)})();
     </div>
     <div class="dial-foot"><span data-hour-out class="num">--:--</span><button type="button" class="now-btn" data-now hidden>Back to now</button></div>
   </aside>
+</section>
+
+<section class="news" aria-label="Latest news">
+  <div class="news-in">
+    <p class="news-label"><span class="news-dot" aria-hidden="true"></span>Latest</p>
+    <div class="news-view">
+      <!-- Newest first. Add a new line at the top for each paper, talk, award or school. -->
+      <ul class="news-track">
+      <li><a href="publications.html#scirep2026b"><time datetime="2026-11">November 2026</time><b>Published</b> Revisiting atmospheric surface layer characteristics at four contrasting turbulence sites, in Scientific Reports</a></li>
+      <li><a href="talks.html#tropmet26"><time datetime="2026-11-19">19 to 21 Nov 2026</time><b>Presented</b> a poster and lightning talk at TROPMET 2026, NCMRWF Noida</a></li>
+      <li><a href="talks.html#rsd26"><time datetime="2026-10-13">13 Oct 2026</time><b>Presented</b> a poster on WRF surface-layer schemes at Research Scholar's Day 2026, IIT Roorkee</a></li>
+      <li><a href="talks.html#egu26"><time datetime="2026-05">May 2026</time><b>Gave an oral talk</b> at the EGU General Assembly 2026 in Vienna</a></li>
+      <li><a href="talks.html#aw-egu"><time datetime="2026-05">May 2026</time><b>Received</b> the EGU Early Career Scientist Travel Support</a></li>
+      <li><a href="publications.html#scirep2026"><time datetime="2026">2026</time><b>Published</b> an impact-based heat stress warning framework for a coastal city, in Scientific Reports</a></li>
+      <li><a href="talks.html#agu25"><time datetime="2025-12">December 2025</time><b>Presented</b> at the AGU Fall Meeting 2025</a></li>
+      <li><a href="talks.html#intromet25"><time datetime="2025-11">November 2025</time><b>Presented</b> a poster at INTROMET-2025, IITM Pune</a></li>
+      <li><a href="talks.html#aw-poster"><time datetime="2025-10-13">13 Oct 2025</time><b>Won</b> the best poster award at Research Scholar's Day 2025, IIT Roorkee</a></li>
+      <li><a href="training.html#hpc4climate"><time datetime="2025-07-28">Jul to Aug 2025</time><b>Attended</b> the HPC4Climate Summer School, Max Planck Institute for Meteorology, on a travel grant</a></li>
+      <li><a href="talks.html#aogs25"><time datetime="2025-07">July 2025</time><b>Presented</b> at AOGS 2025 in Singapore</a></li>
+      <li><a href="talks.html#jpgu25-wayanad"><time datetime="2025-05">May 2025</time><b>Presented</b> two talks at JpGU 2025 in Chiba, Japan</a></li>
+      <li><a href="training.html#ec-training"><time datetime="2025-05-02">May 2025</time><b>Attended</b> eddy covariance systems training by Campbell Scientific, Delhi</a></li>
+      <li><a href="publications.html#waf2025"><time datetime="2025">2025</time><b>Published</b> surface layer parameterization in extreme weather over mountains, in Weather and Forecasting</a></li>
+      <li><a href="publications.html#landslides2025"><time datetime="2025">2025</time><b>Published</b> the Wayanad landslide study, in Landslides</a></li>
+      <li><a href="training.html#nrsc-da"><time datetime="2025-01">January 2025</time><b>Attended</b> advanced data assimilation training at NRSC Hyderabad</a></li>
+      <li><a href="talks.html#agu24"><time datetime="2024-12">December 2024</time><b>Presented</b> at the AGU Fall Meeting 2024</a></li>
+      <li><a href="talks.html#gewex24"><time datetime="2024-07">July 2024</time><b>Presented</b> at the 9th GEWEX Open Science Conference, Sapporo</a></li>
+      <li><a href="talks.html#apstcdrr24"><time datetime="2024-07-12">July 2024</time><b>Presented</b> a poster at the 5th APSTCDRR, IIT Roorkee</a></li>
+      <li><a href="training.html#icts-da"><time datetime="2024-05">May 2024</time><b>Attended</b> the data assimilation school at ICTS Bengaluru</a></li>
+      </ul>
+    </div>
+    <button type="button" class="news-pause" aria-pressed="false">Pause</button>
+  </div>
 </section>
 
 <section class="sec" id="about-short">
@@ -330,11 +362,11 @@ if(m!=='day'&&m!=='night')m=clockMode();r.setAttribute('data-mode',m)})();
   </div>
 </div>
 
-<script src="assets/js/search-index.js?v=46d62c3c" defer></script>
-<script src="assets/js/site.js?v=46d62c3c" defer></script>
-<script src="assets/js/hero.js?v=46d62c3c" defer></script>
-<script src="assets/js/forecast.js?v=46d62c3c" defer></script>
-<script src="assets/js/world-data.js?v=46d62c3c" defer></script>
-<script src="assets/js/map.js?v=46d62c3c" defer></script>
+<script src="assets/js/search-index.js?v=c35c15a4" defer></script>
+<script src="assets/js/site.js?v=c35c15a4" defer></script>
+<script src="assets/js/hero.js?v=c35c15a4" defer></script>
+<script src="assets/js/forecast.js?v=c35c15a4" defer></script>
+<script src="assets/js/world-data.js?v=c35c15a4" defer></script>
+<script src="assets/js/map.js?v=c35c15a4" defer></script>
 </body>
 </html>
