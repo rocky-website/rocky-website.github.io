@@ -46,6 +46,12 @@ PAGES = [
      "How to reach Shiwam Singh at IIT Roorkee.", []),
 ]
 
+# Built and indexed, but not in the menu. Reached from links on other pages.
+EXTRA = [
+    ("news", "News", "News, Shiwam Singh",
+     "Papers, talks, posters, awards and schools of Shiwam Singh, newest first.", []),
+]
+
 # Served by Cloudflare Pages for any address that does not exist. Not in the menu or search.
 NOT_FOUND = ("404", "", "Page not found, Shiwam Singh",
              "This address does not exist on Shiwam Singh's website.", [])
@@ -64,6 +70,28 @@ FIND = re.compile(r'<(\w+)[^>]*?\bid="([^"]+)"[^>]*?\bdata-find="([^"]+)"[^>]*>'
 FIND2 = re.compile(r'<(\w+)[^>]*?\bdata-find="([^"]+)"[^>]*?\bid="([^"]+)"[^>]*>', re.S)
 
 
+NEWS_LI = re.compile(r'<li><a href="([^"]+)"><time datetime="([^"]+)">([^<]+)</time><b>([^<]+)</b>\s*(.*?)</a></li>', re.S)
+
+
+def news_html():
+    """The full news list, made from the running strip on the home page so there is one list to edit."""
+    src = (SRC / "pages" / "index.html").read_text(encoding="utf-8")
+    track = src[src.index('class="news-track"'):]
+    track = track[:track.index("</ul>")]
+    years, out = [], []
+    for href, dt, label, verb, text in NEWS_LI.findall(track):
+        y = dt[:4]
+        if y not in years:
+            if years:
+                out.append("    </ol>\n  </div>\n</section>\n")
+            years.append(y)
+            out.append(f'<section class="sec news-year" id="y{y}">\n  <div class="wrap ml">\n    <div class="side"><h2 class="yr-h">{y}</h2></div>\n    <ol class="log">\n')
+        out.append(f'      <li><time datetime="{dt}">{label}</time><div><p class="t"><b>{verb}</b> {text.strip()}</p><p class="d"><a href="{href}">Details</a></p></div></li>\n')
+    if years:
+        out.append("    </ol>\n  </div>\n</section>\n")
+    return "".join(out)
+
+
 def main():
     layout = (SRC / "layout.html").read_text(encoding="utf-8")
     css_js = b"".join(p.read_bytes() for p in sorted((ROOT / "assets").rglob("*.*")) if p.suffix in {".css", ".js"} and p.name != "search-index.js")
@@ -72,8 +100,10 @@ def main():
     updated = datetime.datetime.now(ist).strftime("%d %B %Y")
 
     index = []
-    for name, label, title, desc, scripts in PAGES + [NOT_FOUND]:
+    for name, label, title, desc, scripts in PAGES + EXTRA + [NOT_FOUND]:
         body = (SRC / "pages" / f"{name}.html").read_text(encoding="utf-8")
+        if name == "news":
+            body = body.replace("{{news}}", news_html())
         href = "./" if name == "index" else f"{name}.html"
         if name != "404":
             index.append({"t": label, "d": desc, "u": href, "k": "Page"})
@@ -110,7 +140,7 @@ def main():
         "window.SEARCH_INDEX=" + json.dumps(uniq, ensure_ascii=False, separators=(",", ":")) + ";\n", encoding="utf-8")
 
     today = datetime.datetime.now(ist).strftime("%Y-%m-%d")
-    urls = "".join(f"  <url><loc>{BASE_URL}{'' if n == 'index' else n + '.html'}</loc><lastmod>{today}</lastmod></url>\n" for n, *_ in PAGES)
+    urls = "".join(f"  <url><loc>{BASE_URL}{'' if n == 'index' else n + '.html'}</loc><lastmod>{today}</lastmod></url>\n" for n, *_ in PAGES + EXTRA)
     (ROOT / "sitemap.xml").write_text(
         '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + urls + "</urlset>\n", encoding="utf-8")
     (ROOT / "robots.txt").write_text(
