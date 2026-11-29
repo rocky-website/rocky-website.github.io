@@ -21,6 +21,10 @@ SRC = ROOT / "src"
 # The address the site is served from (Cloudflare Pages, custom domain).
 BASE_URL = "https://rocky-website.github.io/"
 
+# Visitor statistics (goatcounter.com, no cookies). Put the account code here, for
+# example "shiwamsingh" for shiwamsingh.goatcounter.com, and rebuild. Empty = off.
+GOATCOUNTER = ""
+
 # (file name, menu label, <title>, meta description, extra scripts)
 PAGES = [
     ("index", "Home", "Shiwam Singh, boundary layer meteorology, IIT Roorkee",
@@ -125,7 +129,9 @@ def main():
                 .replace("{{version}}", version)
                 .replace("{{updated}}", updated)
                 .replace("{{head_extra}}", '<meta name="robots" content="noindex">' if name == "404" else "")
-                .replace("{{scripts}}", "\n".join(f'<script src="{s}?v={version}" defer></script>' for s in scripts))
+                .replace("{{scripts}}", "\n".join(f'<script src="{s}?v={version}" defer></script>' for s in scripts)
+                         + (f'\n<script data-goatcounter="https://{GOATCOUNTER}.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>'
+                            if GOATCOUNTER and name != "404" else ""))
                 .replace("{{body}}", body))
         if name == "404":
             # Shown at whatever address was mistyped, so relative links must resolve from the root.
