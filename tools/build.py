@@ -23,7 +23,7 @@ BASE_URL = "https://rocky-website.github.io/"
 
 # Visitor statistics (goatcounter.com, no cookies). Put the account code here, for
 # example "shiwamsingh" for shiwamsingh.goatcounter.com, and rebuild. Empty = off.
-GOATCOUNTER = ""
+GOATCOUNTER = "shiwamsingh"
 
 # (file name, menu label, <title>, meta description, extra scripts)
 PAGES = [
