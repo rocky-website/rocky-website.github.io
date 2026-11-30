@@ -2,7 +2,7 @@
   "albums": [
     {
       "id": "tropmet-2026",
-      "title": "TROPMET 2026, National Conference on PRAGaTI",
+      "title": "TROPMET 2026, National Symposium on PRAGaTI",
       "date": "2026-11-19",
       "place": "NCMRWF, Noida",
       "category": "conference",
@@ -97,6 +97,15 @@
           "tw": 700,
           "th": 525,
           "caption": "With colleagues at the poster session"
+        },
+        {
+          "src": "gallery/photos/tropmet-2026/11.jpg",
+          "thumb": "gallery/thumbs/tropmet-2026/11.jpg",
+          "w": 2000,
+          "h": 1414,
+          "tw": 700,
+          "th": 495,
+          "caption": "Certificate for the poster and lightning oral presentation"
         }
       ],
       "short": "TROPMET 2026, Noida",
