@@ -769,6 +769,27 @@
       "end": "2024-05-17"
     },
     {
+      "id": "wpcm-2023",
+      "title": "Workshop on Weather Prediction and Climate Model",
+      "date": "2023-10-16",
+      "place": "IIT Roorkee",
+      "category": "school",
+      "cover": 0,
+      "photos": [
+        {
+          "src": "gallery/photos/wpcm-2023/01.jpg",
+          "thumb": "gallery/thumbs/wpcm-2023/01.jpg",
+          "w": 1280,
+          "h": 544,
+          "tw": 700,
+          "th": 298,
+          "caption": "Group photo with the workshop participants"
+        }
+      ],
+      "end": "2023-10-20",
+      "short": "Weather and climate model workshop, IIT Roorkee"
+    },
+    {
       "id": "idrim-2023",
       "title": "IDRiM 2023 Conference, IIT Roorkee",
       "date": "2023-09-28",
