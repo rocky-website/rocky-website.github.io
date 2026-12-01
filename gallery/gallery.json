@@ -748,6 +748,27 @@
       "short": "APSTCDRR 2024"
     },
     {
+      "id": "gewex-2024",
+      "title": "9th GEWEX Open Science Conference",
+      "date": "2024-07-07",
+      "place": "Sapporo, Hokkaido, Japan",
+      "category": "conference",
+      "cover": 0,
+      "photos": [
+        {
+          "src": "gallery/photos/gewex-2024/01.jpg",
+          "thumb": "gallery/thumbs/gewex-2024/01.jpg",
+          "w": 1105,
+          "h": 663,
+          "tw": 700,
+          "th": 420,
+          "caption": "Our poster, P-15, at the 9th GEWEX Open Science Conference, presented by Prof. Piyush Srivastava"
+        }
+      ],
+      "end": "2024-07-12",
+      "short": "GEWEX 2024, Sapporo"
+    },
+    {
       "id": "icts-da-2024",
       "title": "Data assimilation in weather and climate models, ICTS",
       "date": "2024-05-06",
