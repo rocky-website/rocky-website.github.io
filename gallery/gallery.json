@@ -708,6 +708,62 @@
       "short": "Central Himalaya"
     },
     {
+      "id": "field-visit-2024-12",
+      "title": "Field visit to the Central Himalaya site with the M.Tech batch of CoEDMM",
+      "date": "2024-12-12",
+      "place": "Central Himalaya, Uttarakhand",
+      "category": "field",
+      "cover": 0,
+      "photos": [
+        {
+          "src": "gallery/photos/field-visit-2024-12/01.jpg",
+          "thumb": "gallery/thumbs/field-visit-2024-12/01.jpg",
+          "w": 1000,
+          "h": 765,
+          "tw": 700,
+          "th": 536,
+          "caption": "Outside the climate monitoring station with the M.Tech students"
+        },
+        {
+          "src": "gallery/photos/field-visit-2024-12/02.jpg",
+          "thumb": "gallery/thumbs/field-visit-2024-12/02.jpg",
+          "w": 1060,
+          "h": 761,
+          "tw": 700,
+          "th": 503,
+          "caption": "The whole group with the snow-capped Himalaya behind us"
+        },
+        {
+          "src": "gallery/photos/field-visit-2024-12/03.jpg",
+          "thumb": "gallery/thumbs/field-visit-2024-12/03.jpg",
+          "w": 1055,
+          "h": 770,
+          "tw": 700,
+          "th": 511,
+          "caption": "On the stone wall with the high peaks in the distance"
+        },
+        {
+          "src": "gallery/photos/field-visit-2024-12/04.jpg",
+          "thumb": "gallery/thumbs/field-visit-2024-12/04.jpg",
+          "w": 1107,
+          "h": 754,
+          "tw": 700,
+          "th": 477,
+          "caption": "Gathered at the foot of the flux tower"
+        },
+        {
+          "src": "gallery/photos/field-visit-2024-12/05.jpg",
+          "thumb": "gallery/thumbs/field-visit-2024-12/05.jpg",
+          "w": 1054,
+          "h": 757,
+          "tw": 700,
+          "th": 503,
+          "caption": "One more with the group on a clear December morning"
+        }
+      ],
+      "short": "Field visit, Dec 2024"
+    },
+    {
       "id": "research-proposal-2024",
       "title": "Research proposal presentation",
       "date": "2024-11",
