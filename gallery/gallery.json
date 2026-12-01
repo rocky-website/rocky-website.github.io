@@ -971,6 +971,45 @@
       "end": "2023-09-30"
     },
     {
+      "id": "foreseed-2023",
+      "title": "FORESEED: Forecasting and Early-Warning of Extreme Events and Disasters, a SERB Accelerate Vigyan and CoEDMM event",
+      "date": "2023-01-02",
+      "place": "IIT Roorkee",
+      "category": "school",
+      "cover": 0,
+      "photos": [
+        {
+          "src": "gallery/photos/foreseed-2023/01.jpg",
+          "thumb": "gallery/thumbs/foreseed-2023/01.jpg",
+          "w": 1028,
+          "h": 626,
+          "tw": 700,
+          "th": 426,
+          "caption": "All the participants and speakers at the inaugural session"
+        },
+        {
+          "src": "gallery/photos/foreseed-2023/02.jpg",
+          "thumb": "gallery/thumbs/foreseed-2023/02.jpg",
+          "w": 1033,
+          "h": 635,
+          "tw": 700,
+          "th": 430,
+          "caption": "On the steps outside the venue during the school"
+        },
+        {
+          "src": "gallery/photos/foreseed-2023/03.jpg",
+          "thumb": "gallery/thumbs/foreseed-2023/03.jpg",
+          "w": 1143,
+          "h": 630,
+          "tw": 700,
+          "th": 386,
+          "caption": "In the classroom between lectures"
+        }
+      ],
+      "end": "2023-01-08",
+      "short": "FORESEED, Jan 2023"
+    },
+    {
       "id": "iith-convocation-2022",
       "title": "Eleventh Convocation, IIT Hyderabad",
       "date": "2022-08",
