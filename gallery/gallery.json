@@ -881,6 +881,15 @@
           "tw": 700,
           "th": 298,
           "caption": "Group photo with the workshop participants"
+        },
+        {
+          "src": "gallery/photos/wpcm-2023/02.jpg",
+          "thumb": "gallery/thumbs/wpcm-2023/02.jpg",
+          "w": 1793,
+          "h": 1267,
+          "tw": 700,
+          "th": 495,
+          "caption": "Certificate of participation"
         }
       ],
       "end": "2023-10-20",
@@ -969,6 +978,48 @@
       ],
       "short": "IDRiM 2023, Roorkee",
       "end": "2023-09-30"
+    },
+    {
+      "id": "eews-2023",
+      "title": "Technical Workshop on Earthquake Early Warning System (EEWS)",
+      "date": "2023-04-10",
+      "place": "CoEDMM, IIT Roorkee",
+      "category": "school",
+      "cover": 0,
+      "photos": [
+        {
+          "src": "gallery/photos/eews-2023/01.jpg",
+          "thumb": "gallery/thumbs/eews-2023/01.jpg",
+          "w": 1672,
+          "h": 1182,
+          "tw": 700,
+          "th": 495,
+          "caption": "Certificate for completing the EEWS workshop"
+        }
+      ],
+      "end": "2023-04-12",
+      "short": "EEWS workshop, Apr 2023"
+    },
+    {
+      "id": "museums-drr-2023",
+      "title": "Disaster Risk Reduction on Museums and Heritage Safety in the Himalayan Region",
+      "date": "2023-02-24",
+      "place": "IIT Roorkee",
+      "category": "school",
+      "cover": 0,
+      "photos": [
+        {
+          "src": "gallery/photos/museums-drr-2023/01.jpg",
+          "thumb": "gallery/thumbs/museums-drr-2023/01.jpg",
+          "w": 1524,
+          "h": 1077,
+          "tw": 700,
+          "th": 495,
+          "caption": "Certificate of participation in the two-day workshop"
+        }
+      ],
+      "end": "2023-02-25",
+      "short": "Museums and heritage DRR, Feb 2023"
     },
     {
       "id": "foreseed-2023",
