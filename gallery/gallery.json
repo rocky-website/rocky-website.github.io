@@ -791,7 +791,7 @@
     },
     {
       "id": "idrim-2023",
-      "title": "IDRiM 2023 Conference, IIT Roorkee",
+      "title": "IDRiM 2023, 13th International Conference of the International Society for Integrated Disaster Risk Management, organised by CoEDMM, IIT Roorkee",
       "date": "2023-09-28",
       "place": "IIT Roorkee",
       "category": "conference",
@@ -850,6 +850,24 @@
           "tw": 700,
           "th": 698,
           "caption": "Group photo of the IDRiM 2023 participants, 28 to 30 September 2023"
+        },
+        {
+          "src": "gallery/photos/idrim-2023/07.jpg",
+          "thumb": "gallery/thumbs/idrim-2023/07.jpg",
+          "w": 922,
+          "h": 528,
+          "tw": 700,
+          "th": 401,
+          "caption": "All the IDRiM 2023 delegates together on the steps of the APJ Abdul Kalam Block"
+        },
+        {
+          "src": "gallery/photos/idrim-2023/08.jpg",
+          "thumb": "gallery/thumbs/idrim-2023/08.jpg",
+          "w": 1148,
+          "h": 646,
+          "tw": 700,
+          "th": 394,
+          "caption": "Speakers and participants in the conference hall, in front of the IDRiM 2023 banner"
         }
       ],
       "short": "IDRiM 2023, Roorkee",
