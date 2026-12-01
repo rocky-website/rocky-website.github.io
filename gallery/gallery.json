@@ -728,6 +728,26 @@
       "short": "Research proposal, Nov 2024"
     },
     {
+      "id": "iddrr-rsd-2024",
+      "title": "International Day for Disaster Risk Reduction and Research Scholar's Day 2024",
+      "date": "2024-10-14",
+      "place": "CoEDMM, IIT Roorkee",
+      "category": "campus",
+      "cover": 0,
+      "photos": [
+        {
+          "src": "gallery/photos/iddrr-rsd-2024/01.jpg",
+          "thumb": "gallery/thumbs/iddrr-rsd-2024/01.jpg",
+          "w": 1040,
+          "h": 692,
+          "tw": 700,
+          "th": 466,
+          "caption": "With fellow research scholars in front of the posters"
+        }
+      ],
+      "short": "Research Scholar's Day 2024"
+    },
+    {
       "id": "apstcdrr-2024",
       "title": "5th Asia-Pacific Science Technology Conference for Disaster Risk Reduction",
       "date": "2024-07-12",
